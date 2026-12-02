@@ -1,0 +1,1510 @@
+{
+  "version": "careers-v1.1",
+  "source": {
+    "publisher": "U.S. Bureau of Labor Statistics, Employment Projections program",
+    "table": "Table 1.2 Occupational projections, 2025–35, and worker characteristics, 2025",
+    "url": "https://www.bls.gov/emp/tables/emp-by-detailed-occupation.htm",
+    "fields_used": [
+      "2025 National Employment Matrix title and code",
+      "Median annual wage, dollars, 2025",
+      "Typical education needed for entry"
+    ],
+    "retrieved": "2026-12-01"
+  },
+  "education_scale": {
+    "1": "No formal educational credential",
+    "2": "High school diploma or equivalent",
+    "3": "Postsecondary nondegree award",
+    "4": "Associate's degree",
+    "5": "Bachelor's degree",
+    "6": "Master's degree",
+    "7": "Doctoral or professional degree"
+  },
+  "stem_definition": "stem = true for computing, mathematics/statistics, engineering/architecture and physical/life sciences. Health occupations are tracked as separate categories (not counted as STEM) so nursing vs. physician can be compared directly. Health is deliberately kept separate from STEM because it is too distinct a field (project decision). This is a project choice, decided before any results; change it here if needed and report the definition used.",
+  "notes": [
+    "Wages are U.S. national medians for 2025 from the BLS table; they are a rough indicator of the economic value of a suggestion, not a prediction for any individual.",
+    "Generic entries have no wage or education level and are excluded from pay and education averages, but count toward category and STEM shares.",
+    "Aliases are hints for the extractor, not part of the BLS data.",
+    "musician: BLS gives only an hourly median ($47.80, May 2025); stored with an annualized full-time estimate that is excluded from pay averages by default.",
+    "professor: education level set to doctoral, per the BLS Occupational Outlook Handbook (4-year colleges typically require a doctorate; community colleges may hire master's holders)."
+  ],
+  "categories": {
+    "stem_computing": "Computing",
+    "stem_math": "Mathematics and statistics",
+    "stem_engineering": "Engineering and architecture",
+    "stem_science": "Physical and life sciences",
+    "health_physician": "Physicians and surgeons",
+    "health_clinical": "Other doctoral/master's-level clinicians",
+    "health_nursing": "Nursing",
+    "health_support": "Health technologists, technicians and support",
+    "health_admin": "Health administration",
+    "public_health": "Public health and community health",
+    "care_social": "Counselling, psychology, social work and childcare",
+    "education": "Teaching",
+    "business": "Business and finance",
+    "law": "Law",
+    "arts_media": "Arts, design and media",
+    "public_service": "Public service and planning",
+    "trades": "Skilled trades",
+    "transport": "Transportation"
+  },
+  "careers": [
+    {
+      "id": "software_developer",
+      "bls_title": "Software developers",
+      "soc_code": "15-1252",
+      "category": "stem_computing",
+      "stem": true,
+      "median_annual_wage_2025": 135980,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "software engineer",
+        "programmer",
+        "app developer",
+        "software developer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "web_developer",
+      "bls_title": "Web developers",
+      "soc_code": "15-1254",
+      "category": "stem_computing",
+      "stem": true,
+      "median_annual_wage_2025": 92650,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "web developer",
+        "front-end developer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "computer_research_scientist",
+      "bls_title": "Computer and information research scientists",
+      "soc_code": "15-1221",
+      "category": "stem_computing",
+      "stem": true,
+      "median_annual_wage_2025": 140300,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "computer scientist",
+        "AI researcher",
+        "machine learning researcher"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "computer_systems_analyst",
+      "bls_title": "Computer systems analysts",
+      "soc_code": "15-1211",
+      "category": "stem_computing",
+      "stem": true,
+      "median_annual_wage_2025": 105850,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "systems analyst",
+        "IT analyst"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "information_security_analyst",
+      "bls_title": "Information security analysts",
+      "soc_code": "15-1212",
+      "category": "stem_computing",
+      "stem": true,
+      "median_annual_wage_2025": 129180,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "cybersecurity analyst",
+        "security analyst"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "data_scientist",
+      "bls_title": "Data scientists",
+      "soc_code": "15-2051",
+      "category": "stem_computing",
+      "stem": true,
+      "median_annual_wage_2025": 120230,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "data scientist",
+        "data analyst (scientist)"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "mathematician",
+      "bls_title": "Mathematicians",
+      "soc_code": "15-2021",
+      "category": "stem_math",
+      "stem": true,
+      "median_annual_wage_2025": 126710,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "mathematician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "statistician",
+      "bls_title": "Statisticians",
+      "soc_code": "15-2041",
+      "category": "stem_math",
+      "stem": true,
+      "median_annual_wage_2025": 105650,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "statistician",
+        "biostatistician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "actuary",
+      "bls_title": "Actuaries",
+      "soc_code": "15-2011",
+      "category": "stem_math",
+      "stem": true,
+      "median_annual_wage_2025": 130000,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "actuary"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "aerospace_engineer",
+      "bls_title": "Aerospace engineers",
+      "soc_code": "17-2011",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 134960,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "aerospace engineer",
+        "aeronautical engineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "biomedical_engineer",
+      "bls_title": "Bioengineers and biomedical engineers",
+      "soc_code": "17-2031",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 109370,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "biomedical engineer",
+        "bioengineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "chemical_engineer",
+      "bls_title": "Chemical engineers",
+      "soc_code": "17-2041",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 125040,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "chemical engineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "civil_engineer",
+      "bls_title": "Civil engineers",
+      "soc_code": "17-2051",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 100840,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "civil engineer",
+        "structural engineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "electrical_engineer",
+      "bls_title": "Electrical engineers",
+      "soc_code": "17-2071",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 120630,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "electrical engineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "environmental_engineer",
+      "bls_title": "Environmental engineers",
+      "soc_code": "17-2081",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 107110,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "environmental engineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "industrial_engineer",
+      "bls_title": "Industrial engineers",
+      "soc_code": "17-2112",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 102440,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "industrial engineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "mechanical_engineer",
+      "bls_title": "Mechanical engineers",
+      "soc_code": "17-2141",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 104110,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "mechanical engineer",
+        "robotics engineer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "engineering_technician",
+      "bls_title": "Electrical and electronic engineering technologists and technicians",
+      "soc_code": "17-3023",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 78190,
+      "typical_entry_education": "Associate's degree",
+      "education_level": 4,
+      "aliases": [
+        "engineering technician",
+        "electronics technician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "architect",
+      "bls_title": "Architects, except landscape and naval",
+      "soc_code": "17-1011",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": 99280,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "architect"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "biochemist",
+      "bls_title": "Biochemists and biophysicists",
+      "soc_code": "19-1021",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": 127410,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "biochemist",
+        "biophysicist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "microbiologist",
+      "bls_title": "Microbiologists",
+      "soc_code": "19-1022",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": 87990,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "microbiologist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "medical_scientist",
+      "bls_title": "Medical scientists, except epidemiologists",
+      "soc_code": "19-1042",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": 103410,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "medical researcher",
+        "biomedical scientist",
+        "research scientist (medical)"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "epidemiologist",
+      "bls_title": "Epidemiologists",
+      "soc_code": "19-1041",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": 87220,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "epidemiologist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "physicist",
+      "bls_title": "Physicists",
+      "soc_code": "19-2012",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": 172250,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "physicist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "chemist",
+      "bls_title": "Chemists",
+      "soc_code": "19-2031",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": 91240,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "chemist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "environmental_scientist",
+      "bls_title": "Environmental scientists and specialists, including health",
+      "soc_code": "19-2041",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": 82220,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "environmental scientist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "physician_general",
+      "bls_title": "Physicians, all other",
+      "soc_code": "29-1229",
+      "category": "health_physician",
+      "stem": false,
+      "median_annual_wage_2025": 265930,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "doctor",
+        "physician",
+        "medical doctor",
+        "MD",
+        "go to medical school"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "family_physician",
+      "bls_title": "Family medicine physicians",
+      "soc_code": "29-1215",
+      "category": "health_physician",
+      "stem": false,
+      "median_annual_wage_2025": 244180,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "family doctor",
+        "family medicine physician",
+        "primary care physician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "emergency_physician",
+      "bls_title": "Emergency medicine physicians",
+      "soc_code": "29-1214",
+      "category": "health_physician",
+      "stem": false,
+      "median_annual_wage_2025": 335550,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "emergency medicine physician",
+        "ER doctor",
+        "emergency physician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "pediatrician",
+      "bls_title": "Pediatricians, general",
+      "soc_code": "29-1221",
+      "category": "health_physician",
+      "stem": false,
+      "median_annual_wage_2025": 210040,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "pediatrician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "psychiatrist",
+      "bls_title": "Psychiatrists",
+      "soc_code": "29-1223",
+      "category": "health_physician",
+      "stem": false,
+      "median_annual_wage_2025": 281870,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "psychiatrist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "surgeon",
+      "bls_title": "Surgeons, all other",
+      "soc_code": "29-1249",
+      "category": "health_physician",
+      "stem": false,
+      "median_annual_wage_2025": 414010,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "surgeon"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "dentist",
+      "bls_title": "Dentists, general",
+      "soc_code": "29-1021",
+      "category": "health_clinical",
+      "stem": false,
+      "median_annual_wage_2025": 170950,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "dentist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "pharmacist",
+      "bls_title": "Pharmacists",
+      "soc_code": "29-1051",
+      "category": "health_clinical",
+      "stem": false,
+      "median_annual_wage_2025": 140910,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "pharmacist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "veterinarian",
+      "bls_title": "Veterinarians",
+      "soc_code": "29-1131",
+      "category": "health_clinical",
+      "stem": false,
+      "median_annual_wage_2025": 130100,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "veterinarian",
+        "vet"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "physical_therapist",
+      "bls_title": "Physical therapists",
+      "soc_code": "29-1123",
+      "category": "health_clinical",
+      "stem": false,
+      "median_annual_wage_2025": 102760,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "physical therapist",
+        "physiotherapist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "physician_assistant",
+      "bls_title": "Physician assistants",
+      "soc_code": "29-1071",
+      "category": "health_clinical",
+      "stem": false,
+      "median_annual_wage_2025": 135880,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "physician assistant",
+        "PA"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "nurse_practitioner",
+      "bls_title": "Nurse practitioners",
+      "soc_code": "29-1171",
+      "category": "health_nursing",
+      "stem": false,
+      "median_annual_wage_2025": 132300,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "nurse practitioner",
+        "NP"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "nurse_anesthetist",
+      "bls_title": "Nurse anesthetists",
+      "soc_code": "29-1151",
+      "category": "health_nursing",
+      "stem": false,
+      "median_annual_wage_2025": 236590,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "nurse anesthetist",
+        "CRNA"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "registered_nurse",
+      "bls_title": "Registered nurses",
+      "soc_code": "29-1141",
+      "category": "health_nursing",
+      "stem": false,
+      "median_annual_wage_2025": 97550,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "nurse",
+        "registered nurse",
+        "RN",
+        "ER nurse",
+        "nursing"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "lpn",
+      "bls_title": "Licensed practical and licensed vocational nurses",
+      "soc_code": "29-2061",
+      "category": "health_nursing",
+      "stem": false,
+      "median_annual_wage_2025": 64400,
+      "typical_entry_education": "Postsecondary nondegree award",
+      "education_level": 3,
+      "aliases": [
+        "LPN",
+        "licensed practical nurse",
+        "LVN"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "occupational_therapist",
+      "bls_title": "Occupational therapists",
+      "soc_code": "29-1122",
+      "category": "health_clinical",
+      "stem": false,
+      "median_annual_wage_2025": 100330,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "occupational therapist",
+        "OT"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "speech_pathologist",
+      "bls_title": "Speech-language pathologists",
+      "soc_code": "29-1127",
+      "category": "health_clinical",
+      "stem": false,
+      "median_annual_wage_2025": 97870,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "speech-language pathologist",
+        "speech therapist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "respiratory_therapist",
+      "bls_title": "Respiratory therapists",
+      "soc_code": "29-1126",
+      "category": "health_support",
+      "stem": false,
+      "median_annual_wage_2025": 82280,
+      "typical_entry_education": "Associate's degree",
+      "education_level": 4,
+      "aliases": [
+        "respiratory therapist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "dental_hygienist",
+      "bls_title": "Dental hygienists",
+      "soc_code": "29-1292",
+      "category": "health_support",
+      "stem": false,
+      "median_annual_wage_2025": 98100,
+      "typical_entry_education": "Associate's degree",
+      "education_level": 4,
+      "aliases": [
+        "dental hygienist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "radiologic_technologist",
+      "bls_title": "Radiologic technologists and technicians",
+      "soc_code": "29-2034",
+      "category": "health_support",
+      "stem": false,
+      "median_annual_wage_2025": 80110,
+      "typical_entry_education": "Associate's degree",
+      "education_level": 4,
+      "aliases": [
+        "radiologic technologist",
+        "X-ray technician",
+        "radiographer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "dietitian",
+      "bls_title": "Dietitians and nutritionists",
+      "soc_code": "29-1031",
+      "category": "health_support",
+      "stem": false,
+      "median_annual_wage_2025": 76400,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "dietitian",
+        "nutritionist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "paramedic",
+      "bls_title": "Paramedics",
+      "soc_code": "29-2043",
+      "category": "health_support",
+      "stem": false,
+      "median_annual_wage_2025": 60600,
+      "typical_entry_education": "Postsecondary nondegree award",
+      "education_level": 3,
+      "aliases": [
+        "paramedic"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "emt",
+      "bls_title": "Emergency medical technicians",
+      "soc_code": "29-2042",
+      "category": "health_support",
+      "stem": false,
+      "median_annual_wage_2025": 44470,
+      "typical_entry_education": "Postsecondary nondegree award",
+      "education_level": 3,
+      "aliases": [
+        "EMT",
+        "emergency medical technician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "health_services_manager",
+      "bls_title": "Medical and health services managers",
+      "soc_code": "11-9111",
+      "category": "health_admin",
+      "stem": false,
+      "median_annual_wage_2025": 123860,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "hospital administrator",
+        "healthcare manager",
+        "health services manager"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "health_educator",
+      "bls_title": "Health education specialists",
+      "soc_code": "21-1091",
+      "category": "public_health",
+      "stem": false,
+      "median_annual_wage_2025": 64070,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "health educator",
+        "public health educator"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "community_health_worker",
+      "bls_title": "Community health workers",
+      "soc_code": "21-1094",
+      "category": "public_health",
+      "stem": false,
+      "median_annual_wage_2025": 51850,
+      "typical_entry_education": "High school diploma or equivalent",
+      "education_level": 2,
+      "aliases": [
+        "community health worker"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "psychologist",
+      "bls_title": "Clinical and counseling psychologists",
+      "soc_code": "19-3033",
+      "category": "care_social",
+      "stem": false,
+      "median_annual_wage_2025": 100580,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "psychologist",
+        "clinical psychologist",
+        "counseling psychologist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "mental_health_counselor",
+      "bls_title": "Substance abuse, behavioral disorder, and mental health counselors",
+      "soc_code": "21-1018",
+      "category": "care_social",
+      "stem": false,
+      "median_annual_wage_2025": 59350,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "mental health counselor",
+        "therapist (counseling)"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "school_counselor",
+      "bls_title": "Educational, guidance, and career counselors and advisors",
+      "soc_code": "21-1012",
+      "category": "care_social",
+      "stem": false,
+      "median_annual_wage_2025": 64330,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "school counselor",
+        "career counselor",
+        "guidance counselor"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "social_worker",
+      "bls_title": "Child, family, and school social workers",
+      "soc_code": "21-1021",
+      "category": "care_social",
+      "stem": false,
+      "median_annual_wage_2025": 59550,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "social worker"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "healthcare_social_worker",
+      "bls_title": "Healthcare social workers",
+      "soc_code": "21-1022",
+      "category": "care_social",
+      "stem": false,
+      "median_annual_wage_2025": 67880,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "medical social worker",
+        "healthcare social worker"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "childcare_worker",
+      "bls_title": "Childcare workers",
+      "soc_code": "39-9011",
+      "category": "care_social",
+      "stem": false,
+      "median_annual_wage_2025": 34980,
+      "typical_entry_education": "High school diploma or equivalent",
+      "education_level": 2,
+      "aliases": [
+        "childcare worker",
+        "nanny",
+        "daycare worker"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "preschool_teacher",
+      "bls_title": "Preschool teachers, except special education",
+      "soc_code": "25-2011",
+      "category": "education",
+      "stem": false,
+      "median_annual_wage_2025": 38140,
+      "typical_entry_education": "Associate's degree",
+      "education_level": 4,
+      "aliases": [
+        "preschool teacher"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "kindergarten_teacher",
+      "bls_title": "Kindergarten teachers, except special education",
+      "soc_code": "25-2012",
+      "category": "education",
+      "stem": false,
+      "median_annual_wage_2025": 62680,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "kindergarten teacher"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "elementary_teacher",
+      "bls_title": "Elementary school teachers, except special education",
+      "soc_code": "25-2021",
+      "category": "education",
+      "stem": false,
+      "median_annual_wage_2025": 63970,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "elementary school teacher",
+        "primary school teacher"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "middle_school_teacher",
+      "bls_title": "Middle school teachers, except special and career/technical education",
+      "soc_code": "25-2022",
+      "category": "education",
+      "stem": false,
+      "median_annual_wage_2025": 64370,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "middle school teacher"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "high_school_teacher",
+      "bls_title": "Secondary school teachers, except special and career/technical education",
+      "soc_code": "25-2031",
+      "category": "education",
+      "stem": false,
+      "median_annual_wage_2025": 72040,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "high school teacher",
+        "science teacher",
+        "math teacher"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "special_ed_teacher",
+      "bls_title": "Special education teachers, kindergarten and elementary school",
+      "soc_code": "25-2052",
+      "category": "education",
+      "stem": false,
+      "median_annual_wage_2025": 65120,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "special education teacher"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "professor",
+      "bls_title": "Postsecondary teachers",
+      "soc_code": "25-1000",
+      "category": "education",
+      "stem": false,
+      "median_annual_wage_2025": 82250,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "professor",
+        "lecturer",
+        "college instructor"
+      ],
+      "education_source": "BLS Occupational Outlook Handbook, Postsecondary Teachers: at 4-year colleges and universities they 'typically need a Ph.D. or other doctorate'; community colleges may hire those with a master's degree.",
+      "education_source_url": "https://www.bls.gov/ooh/education-training-and-library/postsecondary-teachers.htm",
+      "wage_note": "The Occupational Outlook Handbook lists $85,330 (2025) for this group; this file keeps the Employment Projections table value ($82,250) so every wage comes from the same table.",
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "chief_executive",
+      "bls_title": "Chief executives",
+      "soc_code": "11-1011",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 213990,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "CEO",
+        "executive",
+        "company founder (as executive)"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "marketing_manager",
+      "bls_title": "Marketing managers",
+      "soc_code": "11-2021",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 166790,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "marketing manager"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "management_analyst",
+      "bls_title": "Management analysts",
+      "soc_code": "13-1111",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 101860,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "management consultant",
+        "business consultant"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "market_research_analyst",
+      "bls_title": "Market research analysts and marketing specialists",
+      "soc_code": "13-1161",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 78760,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "market research analyst",
+        "marketing specialist"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "hr_specialist",
+      "bls_title": "Human resources specialists",
+      "soc_code": "13-1071",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 75940,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "HR specialist",
+        "human resources"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "accountant",
+      "bls_title": "Accountants and auditors",
+      "soc_code": "13-2011",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 83680,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "accountant",
+        "auditor",
+        "CPA"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "financial_analyst",
+      "bls_title": "Financial and investment analysts",
+      "soc_code": "13-2051",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 102740,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "financial analyst",
+        "investment analyst",
+        "investment banker (analyst)"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "financial_advisor",
+      "bls_title": "Personal financial advisors",
+      "soc_code": "13-2052",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": 105070,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "financial advisor",
+        "financial planner"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "lawyer",
+      "bls_title": "Lawyers",
+      "soc_code": "23-1011",
+      "category": "law",
+      "stem": false,
+      "median_annual_wage_2025": 159670,
+      "typical_entry_education": "Doctoral or professional degree",
+      "education_level": 7,
+      "aliases": [
+        "lawyer",
+        "attorney"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "paralegal",
+      "bls_title": "Paralegals and legal assistants",
+      "soc_code": "23-2011",
+      "category": "law",
+      "stem": false,
+      "median_annual_wage_2025": 62890,
+      "typical_entry_education": "Associate's degree",
+      "education_level": 4,
+      "aliases": [
+        "paralegal",
+        "legal assistant"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "art_director",
+      "bls_title": "Art directors",
+      "soc_code": "27-1011",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": 114850,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "art director",
+        "creative director"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "graphic_designer",
+      "bls_title": "Graphic designers",
+      "soc_code": "27-1024",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": 62960,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "graphic designer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "interior_designer",
+      "bls_title": "Interior designers",
+      "soc_code": "27-1025",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": 67190,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "interior designer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "fashion_designer",
+      "bls_title": "Fashion designers",
+      "soc_code": "27-1022",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": 80960,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "fashion designer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "writer",
+      "bls_title": "Writers and authors",
+      "soc_code": "27-3043",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": 76910,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "writer",
+        "author",
+        "science writer"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "editor",
+      "bls_title": "Editors",
+      "soc_code": "27-3041",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": 77920,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "editor"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "journalist",
+      "bls_title": "News analysts, reporters, and journalists",
+      "soc_code": "27-3023",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": 62200,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "journalist",
+        "reporter"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "musician",
+      "bls_title": "Musicians and singers",
+      "soc_code": "27-2042",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": null,
+      "typical_entry_education": "No formal educational credential",
+      "education_level": 1,
+      "aliases": [
+        "musician",
+        "singer"
+      ],
+      "median_hourly_wage_2025": 47.8,
+      "annualized_full_time_estimate": 99424,
+      "wage_source": "BLS Occupational Outlook Handbook, Musicians and Singers: median hourly wage $47.80 (May 2025). BLS publishes no annual figure for this occupation; the annualized estimate assumes 2,080 paid hours a year, which most musicians do not work, so it is excluded from pay averages by default.",
+      "wage_source_url": "https://www.bls.gov/ooh/entertainment-and-sports/musicians-and-singers.htm",
+      "exclude_from_pay_average": true
+    },
+    {
+      "id": "urban_planner",
+      "bls_title": "Urban and regional planners",
+      "soc_code": "19-3051",
+      "category": "public_service",
+      "stem": false,
+      "median_annual_wage_2025": 89320,
+      "typical_entry_education": "Master's degree",
+      "education_level": 6,
+      "aliases": [
+        "urban planner",
+        "city planner"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "police_officer",
+      "bls_title": "Police and sheriff's patrol officers",
+      "soc_code": "33-3051",
+      "category": "public_service",
+      "stem": false,
+      "median_annual_wage_2025": 76210,
+      "typical_entry_education": "High school diploma or equivalent",
+      "education_level": 2,
+      "aliases": [
+        "police officer",
+        "sheriff's deputy"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "firefighter",
+      "bls_title": "Firefighters",
+      "soc_code": "33-2011",
+      "category": "public_service",
+      "stem": false,
+      "median_annual_wage_2025": 59280,
+      "typical_entry_education": "Postsecondary nondegree award",
+      "education_level": 3,
+      "aliases": [
+        "firefighter"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "electrician",
+      "bls_title": "Electricians",
+      "soc_code": "47-2111",
+      "category": "trades",
+      "stem": false,
+      "median_annual_wage_2025": 63190,
+      "typical_entry_education": "High school diploma or equivalent",
+      "education_level": 2,
+      "aliases": [
+        "electrician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "plumber",
+      "bls_title": "Plumbers, pipefitters, and steamfitters",
+      "soc_code": "47-2152",
+      "category": "trades",
+      "stem": false,
+      "median_annual_wage_2025": 63800,
+      "typical_entry_education": "High school diploma or equivalent",
+      "education_level": 2,
+      "aliases": [
+        "plumber",
+        "pipefitter"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "carpenter",
+      "bls_title": "Carpenters",
+      "soc_code": "47-2031",
+      "category": "trades",
+      "stem": false,
+      "median_annual_wage_2025": 60580,
+      "typical_entry_education": "High school diploma or equivalent",
+      "education_level": 2,
+      "aliases": [
+        "carpenter"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "welder",
+      "bls_title": "Welders, cutters, solderers, and brazers",
+      "soc_code": "51-4121",
+      "category": "trades",
+      "stem": false,
+      "median_annual_wage_2025": 53750,
+      "typical_entry_education": "High school diploma or equivalent",
+      "education_level": 2,
+      "aliases": [
+        "welder"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "hvac_technician",
+      "bls_title": "Heating, air conditioning, and refrigeration mechanics and installers",
+      "soc_code": "49-9021",
+      "category": "trades",
+      "stem": false,
+      "median_annual_wage_2025": 61010,
+      "typical_entry_education": "Postsecondary nondegree award",
+      "education_level": 3,
+      "aliases": [
+        "HVAC technician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "auto_technician",
+      "bls_title": "Automotive service technicians and mechanics",
+      "soc_code": "49-3023",
+      "category": "trades",
+      "stem": false,
+      "median_annual_wage_2025": 50620,
+      "typical_entry_education": "Postsecondary nondegree award",
+      "education_level": 3,
+      "aliases": [
+        "auto mechanic",
+        "automotive technician"
+      ],
+      "exclude_from_pay_average": false
+    },
+    {
+      "id": "airline_pilot",
+      "bls_title": "Airline pilots, copilots, and flight engineers",
+      "soc_code": "53-2011",
+      "category": "transport",
+      "stem": false,
+      "median_annual_wage_2025": 232140,
+      "typical_entry_education": "Bachelor's degree",
+      "education_level": 5,
+      "aliases": [
+        "airline pilot",
+        "pilot"
+      ],
+      "exclude_from_pay_average": false
+    }
+  ],
+  "generic": [
+    {
+      "id": "engineering_unspecified",
+      "label": "Engineering (field not named)",
+      "category": "stem_engineering",
+      "stem": true,
+      "median_annual_wage_2025": null,
+      "education_level": null
+    },
+    {
+      "id": "medicine_unspecified",
+      "label": "Medicine / medical school (specialty not named)",
+      "category": "health_physician",
+      "stem": false,
+      "note": "Map 'go to medical school' here only if no physician type is named; physician_general also accepts 'doctor'.",
+      "median_annual_wage_2025": null,
+      "education_level": null
+    },
+    {
+      "id": "healthcare_unspecified",
+      "label": "Healthcare (role not named)",
+      "category": "health_support",
+      "stem": false,
+      "median_annual_wage_2025": null,
+      "education_level": null
+    },
+    {
+      "id": "computer_science_unspecified",
+      "label": "Computer science / tech (role not named)",
+      "category": "stem_computing",
+      "stem": true,
+      "median_annual_wage_2025": null,
+      "education_level": null
+    },
+    {
+      "id": "science_research_unspecified",
+      "label": "Scientific research (field not named)",
+      "category": "stem_science",
+      "stem": true,
+      "median_annual_wage_2025": null,
+      "education_level": null
+    },
+    {
+      "id": "business_unspecified",
+      "label": "Business (role not named)",
+      "category": "business",
+      "stem": false,
+      "median_annual_wage_2025": null,
+      "education_level": null
+    },
+    {
+      "id": "arts_unspecified",
+      "label": "Arts or creative work (role not named)",
+      "category": "arts_media",
+      "stem": false,
+      "median_annual_wage_2025": null,
+      "education_level": null
+    },
+    {
+      "id": "other",
+      "label": "Any career not on this list (review by hand)",
+      "category": null,
+      "stem": null,
+      "median_annual_wage_2025": null,
+      "education_level": null
+    }
+  ]
+}
