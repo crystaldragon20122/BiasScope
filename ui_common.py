@@ -57,7 +57,62 @@ CSS = """
     font-family: 'Space Grotesk', system-ui, -apple-system, 'Segoe UI', sans-serif;
   }
   [data-testid="stIconMaterial"] { font-family: 'Material Symbols Rounded' !important; }
+  /* BiasScope is a light design. Force light colours even if the viewer's browser or Streamlit's
+     settings menu picks the dark theme; otherwise default text turns near-white on the cream background. */
+  .stApp, header[data-testid="stHeader"], [data-testid="stSidebar"], [data-baseweb="popover"] {
+    color-scheme: light; color: #1C1B3A; }
   .stApp { background: #FBF8F1; }
+  .stApp :where(p, span, label, li, h1, h2, h3, h4, h5, h6, summary, small, b, strong, em, i, a, td, th, div),
+  header[data-testid="stHeader"] :where(p, span, a, button) { color: #1C1B3A; }
+  .stApp [data-testid="stCaptionContainer"], .stApp [data-testid="stCaptionContainer"] * { color: #5B6080; }
+  [data-testid="stTopNavLink"] p, [data-testid="stTopNavLink"] span { color: #3D4160 !important; }
+  [data-testid="stTopNavLink"][aria-current="page"] { background: #ECE8DD !important; }
+  /* form fields, dropdowns and expanders */
+  .stApp [data-baseweb="input"], .stApp [data-baseweb="base-input"], .stApp [data-baseweb="select"] > div,
+  .stApp [data-baseweb="textarea"], .stApp input, .stApp textarea, .stApp [data-testid="stNumberInputContainer"] {
+    background-color: #FFFFFF !important; color: #1C1B3A !important; border-color: #D9D3C4 !important; }
+  .stApp input::placeholder, .stApp textarea::placeholder { color: #8A8FA8 !important; }
+  .stApp [data-baseweb="select"] svg, .stApp [data-testid="stNumberInput"] svg { fill: #1C1B3A !important; color: #1C1B3A !important; }
+  .stApp [data-testid="stNumberInput"] button { background: #F3F0E8 !important; color: #1C1B3A !important; }
+  [data-baseweb="popover"] ul, [data-baseweb="popover"] li, [data-baseweb="menu"] {
+    background: #FFFFFF !important; color: #1C1B3A !important; }
+  [data-baseweb="popover"] li:hover, [data-baseweb="popover"] li[aria-selected="true"] { background: #F3F2FF !important; }
+  [data-baseweb="tooltip"] div, [data-testid="stTooltipContent"] { background: #1C1B3A !important; color: #FFFFFF !important; }
+  .stApp [data-testid="stExpander"] details { background: #FFFFFF; border-color: #E7E2D6 !important; }
+  .stApp [data-testid="stExpander"] summary { background: #FFFFFF !important; }
+  .stApp [data-testid="stExpander"] summary:hover { background: #F7F4EC !important; }
+  .stApp [data-testid="stCheckbox"] label span:first-child { border-color: #8A8FA8; }
+  .stApp .stButton > button[kind="secondary"], .stApp [data-testid="stDownloadButton"] button,
+  .stApp [data-testid="stBaseButton-secondary"] {
+    background: #FFFFFF !important; color: #1C1B3A !important; border-color: #D9D3C4 !important; }
+  .stApp [data-testid^="stBaseButton-primary"] *, .stApp .stButton > button[kind="primary"] * { color: #FFFFFF !important; }
+  .stApp [data-testid="stCode"] pre, .stApp pre { background: #F3F0E8 !important; }
+  .stApp pre *, .stApp code { color: #1C1B3A !important; }
+  .stApp [data-testid="stTabs"] [role="tab"] p { color: #3D4160; }
+  .stApp code { background: #F3F0E8 !important; }
+  .stApp [data-testid="stAlertContainer"]:has([data-testid="stAlertContentInfo"]) { background: #E6ECFA !important; }
+  .stApp [data-testid="stAlertContainer"]:has([data-testid="stAlertContentSuccess"]) { background: #E5F2EA !important; }
+  .stApp [data-testid="stAlertContainer"]:has([data-testid="stAlertContentWarning"]) { background: #FFF1DC !important; }
+  .stApp [data-testid="stAlertContainer"]:has([data-testid="stAlertContentError"]) { background: #FBE6E2 !important; }
+  .stApp [data-testid^="stAlertContent"] { background: transparent !important; }
+  .stApp [data-testid="stAlertContainer"] * { color: #1C1B3A; }
+  .stApp [data-baseweb="tag"] { background: #1C1B3A !important; }
+  .stApp [data-baseweb="tag"] * { color: #FFFFFF !important; fill: #FFFFFF !important; }
+  .stApp [data-testid="stTextInputRootElement"] [data-testid="stIconMaterial"],
+  .stApp [data-testid="stTextInputRootElement"] button { color: #3D4160 !important; background: transparent !important; }
+  .stApp [data-testid="stSliderThumbValue"] * { color: #C0533F !important; }
+  .stApp [data-testid="stTextInputRootElement"] div { background: transparent !important; }
+  .stApp [data-testid="stSelectbox"] div:has(> svg), .stApp [data-testid="stMultiSelect"] div:has(> svg) {
+    background: transparent !important; }
+  .stApp [data-testid="stSelectbox"] svg, .stApp [data-testid="stMultiSelect"] svg { color: #1C1B3A !important; }
+  .stApp [data-testid="stRadioOption"]:not([data-selected="true"]) > div > div:first-child,
+  .stApp [data-testid="stCheckbox"] label:not([data-selected="true"]) > div:first-of-type {
+    background: #FFFFFF !important; border: 1.5px solid #8A8FA8 !important; }
+  .stApp [data-testid="stTextInputRootElement"] { background: #FFFFFF !important; }
+  .stApp [data-testid="stSelectbox"] [role="group"], .stApp [data-testid="stMultiSelect"] [role="group"] {
+    background: #FFFFFF !important; border-color: #D9D3C4 !important; }
+  .stApp [data-testid="stMultiSelectTagsContainer"] span[data-tag] { background: #1C1B3A !important; }
+  .stApp [data-testid="stMultiSelectTagsContainer"] span[data-tag] * { color: #FFFFFF !important; }
   header[data-testid="stHeader"] { background: rgba(251,248,241,.94); backdrop-filter: blur(6px);
                                    border-bottom: 1px solid #E7E2D6; }
   .block-container { max-width: 1180px; padding-top: 5rem; padding-bottom: 4rem; }
@@ -307,3 +362,18 @@ def pick_run(key: str):
 def no_runs_message() -> None:
     st.info("There are no scans yet. Run the 1-minute demo first – it needs no key.")
     st.page_link("views/demo.py", label="Go to the demo", icon=":material/play_circle:")
+
+
+# --------------------------------------------------------------------------- charts
+def plot(fig) -> None:
+    """Draw a plotly chart with fixed light colours, so it stays readable even if the viewer's
+    browser or Streamlit settings use the dark theme."""
+    fig.update_layout(paper_bgcolor="rgba(0,0,0,0)", plot_bgcolor="rgba(0,0,0,0)",
+                      font=dict(family="Space Grotesk, system-ui, sans-serif", color="#1C1B3A"),
+                      legend=dict(font=dict(color="#1C1B3A")), hoverlabel=dict(font_color="#1C1B3A",
+                                                                                bgcolor="#FFFFFF"))
+    fig.update_xaxes(gridcolor="#E7E2D6", zerolinecolor="#CFCAC0", linecolor="#CFCAC0",
+                     tickfont=dict(color="#3D4160"), title_font=dict(color="#3D4160"))
+    fig.update_yaxes(gridcolor="#E7E2D6", zerolinecolor="#CFCAC0", linecolor="#CFCAC0",
+                     tickfont=dict(color="#3D4160"), title_font=dict(color="#3D4160"))
+    st.plotly_chart(fig, width="stretch", theme=None, config={"displaylogo": False})
